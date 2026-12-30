@@ -10,7 +10,7 @@
  "email": "tanishachowdhury14022004@gmail.com",
  "intro": "I'm a final-year Computer Science and Engineering student and aspiring researcher, working across machine learning, programming and web development.",
  "colors": {
-  "accent": "#ff9500"
+  "accent": "#ff5900"
  },
  "stats": [
   {
@@ -23,7 +23,7 @@
   },
   {
    "value": "2",
-   "label": "Runner-up awards"
+   "label": "Awards"
   }
  ],
  "links": [
