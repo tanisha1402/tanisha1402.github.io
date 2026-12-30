@@ -1,0 +1,315 @@
+{
+ "name": "Tanisha Chowdhury",
+ "roles": [
+  "Machine learning researcher",
+  "Software developer",
+  "Competitive programmer",
+  "CSE undergraduate"
+ ],
+ "location": "Chattogram, Bangladesh",
+ "email": "tanishachowdhury14022004@gmail.com",
+ "intro": "I'm a final-year Computer Science and Engineering student and aspiring researcher, working across machine learning, programming and web development.",
+ "colors": {
+  "accent": "#ff9500"
+ },
+ "stats": [
+  {
+   "value": "3.75",
+   "label": "CGPA"
+  },
+  {
+   "value": "1",
+   "label": "Conference paper presented"
+  },
+  {
+   "value": "2",
+   "label": "Runner-up awards"
+  }
+ ],
+ "links": [
+  {
+   "label": "GitHub",
+   "url": "https://github.com/tanisha1402"
+  },
+  {
+   "label": "Codeforces (Pupil)",
+   "url": "https://codeforces.com/profile/tanisha_1402"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Education",
+   "layout": "timeline",
+   "items": [
+    {
+     "title": "B.Sc. in Computer Science and Engineering",
+     "subtitle": "International Islamic University Chittagong",
+     "meta": "2023 – 2027 (expected)",
+     "text": "CGPA 3.75",
+     "link": "",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "title": "Research",
+   "layout": "timeline",
+   "items": [
+    {
+     "title": "A Machine Learning Pipeline for ESG Pillar Attribution: From Prediction to Causal Validation",
+     "subtitle": "ICISET 2026, International Islamic University Chittagong",
+     "meta": "8–10 November 2026",
+     "text": "Presented with co-authors Maimuna Tabasum, Maisha Mehrin and Miskatul Jannat. Paper ID 864.",
+     "link": "",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "title": "Projects",
+   "layout": "cards",
+   "items": [
+    {
+     "title": "TerraLens",
+     "subtitle": "Earth observation lab",
+     "meta": "",
+     "text": "Processes real Sentinel-1 radar data over the Jamuna River to show water change on interactive maps, with learning missions.",
+     "link": "https://github.com/tanisha1402/Orielle",
+     "tags": [
+      "Python",
+      "FastAPI",
+      "Sentinel-1 SAR"
+     ]
+    },
+    {
+     "title": "Dolil",
+     "subtitle": "Solo buildathon project, YUNet AIgnite 2026",
+     "meta": "",
+     "text": "An AI-assisted preliminary due-diligence tool that helps people understand and compare Bangladeshi property documents.",
+     "link": "https://github.com/tanisha1402/dolil",
+     "tags": [
+      "JavaScript",
+      "Node.js",
+      "Google AI"
+     ]
+    },
+    {
+     "title": "StudySync",
+     "subtitle": "Team project",
+     "meta": "",
+     "text": "A student workspace for tasks, projects, notes, events and progress tracking, with secure sign-in.",
+     "link": "https://github.com/tanisha1402/StudySync",
+     "tags": [
+      "MongoDB",
+      "Express",
+      "React",
+      "Node.js"
+     ]
+    },
+    {
+     "title": "Smart City Resource Management",
+     "subtitle": "C++ simulation",
+     "meta": "",
+     "text": "Manages power, water, waste and emergency services using greedy, divide and conquer, and dynamic programming methods.",
+     "link": "https://github.com/tanisha1402/Smart-City-Resource-Management-System",
+     "tags": [
+      "C++",
+      "Algorithms"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Skills",
+   "layout": "cards",
+   "items": [
+    {
+     "title": "Programming",
+     "subtitle": "",
+     "meta": "",
+     "text": "",
+     "link": "",
+     "tags": [
+      "C",
+      "C++",
+      "Python",
+      "Dart"
+     ]
+    },
+    {
+     "title": "Web development",
+     "subtitle": "",
+     "meta": "",
+     "text": "",
+     "link": "",
+     "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PHP",
+      "React",
+      "Flutter"
+     ]
+    },
+    {
+     "title": "Machine learning",
+     "subtitle": "",
+     "meta": "",
+     "text": "",
+     "link": "",
+     "tags": [
+      "Deep Learning",
+      "Computer Vision",
+      "TensorFlow",
+      "PyTorch",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn"
+     ]
+    },
+    {
+     "title": "Databases",
+     "subtitle": "",
+     "meta": "",
+     "text": "",
+     "link": "",
+     "tags": [
+      "MySQL",
+      "MongoDB",
+      "Oracle 10g"
+     ]
+    },
+    {
+     "title": "QA and testing",
+     "subtitle": "",
+     "meta": "",
+     "text": "",
+     "link": "",
+     "tags": [
+      "Manual Testing",
+      "Bug Reporting",
+      "UI/UX and Usability Testing",
+      "Cross-Browser Testing",
+      "API Testing (Postman)"
+     ]
+    },
+    {
+     "title": "Tools",
+     "subtitle": "",
+     "meta": "",
+     "text": "",
+     "link": "",
+     "tags": [
+      "Git",
+      "GitHub",
+      "Jupyter Notebook"
+     ]
+    },
+    {
+     "title": "Languages",
+     "subtitle": "",
+     "meta": "",
+     "text": "",
+     "link": "",
+     "tags": [
+      "English",
+      "Bangla"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Leadership and experience",
+   "layout": "timeline",
+   "items": [
+    {
+     "title": "Operation & Program Organizing Executive",
+     "subtitle": "IEEE Computational Intelligence Society, IIUC",
+     "meta": "Oct 2026 – Present",
+     "text": "",
+     "link": "",
+     "tags": []
+    },
+    {
+     "title": "Associate, IT Department",
+     "subtitle": "Youth School for Social Entrepreneurs (YSSE)",
+     "meta": "Sep 2026 – Present",
+     "text": "",
+     "link": "",
+     "tags": []
+    },
+    {
+     "title": "Assistant General Secretary",
+     "subtitle": "IIUC Female Competitive Programming Society",
+     "meta": "Mar 2026 – Present",
+     "text": "",
+     "link": "",
+     "tags": []
+    },
+    {
+     "title": "Organizing Secretary",
+     "subtitle": "IIUC Female Competitive Programming Society",
+     "meta": "Mar 2026 – Nov 2026",
+     "text": "",
+     "link": "",
+     "tags": []
+    },
+    {
+     "title": "Management Trainee, Operations Management",
+     "subtitle": "Youth School for Social Entrepreneurs (YSSE)",
+     "meta": "May 2026 – Aug 2026",
+     "text": "",
+     "link": "",
+     "tags": []
+    },
+    {
+     "title": "Intern",
+     "subtitle": "Bangladesh Youth Skills Development Organisation (BYSDO)",
+     "meta": "Mar 2026 – May 2026",
+     "text": "",
+     "link": "",
+     "tags": []
+    },
+    {
+     "title": "Monitoring Manager (Intern), Graphic Design Unit",
+     "subtitle": "Youth School for Social Entrepreneurs (YSSE)",
+     "meta": "Dec 2025 – May 2026",
+     "text": "",
+     "link": "",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "title": "Achievements",
+   "layout": "cards",
+   "items": [
+    {
+     "title": "1st Runner-Up",
+     "subtitle": "Research Blueprint 101: Abstract Writing Competition",
+     "meta": "",
+     "text": "",
+     "link": "",
+     "tags": []
+    },
+    {
+     "title": "1st Runner-Up",
+     "subtitle": "Hacktoberfest, Hack Day Chittagong",
+     "meta": "",
+     "text": "",
+     "link": "",
+     "tags": []
+    },
+    {
+     "title": "35th Place",
+     "subtitle": "Datathon, IIUC CSE Tech Fest 2026",
+     "meta": "",
+     "text": "",
+     "link": "",
+     "tags": []
+    }
+   ]
+  }
+ ]
+}

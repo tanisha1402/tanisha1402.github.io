@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; require-trusted-types-for 'script'; upgrade-insecure-requests; connect-src https://api.github.com">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><title>Admin</title><link rel="stylesheet" href="style.css?v=4"><link rel="stylesheet" href="admin.css?v=4"></head>
+<body><main class="admin"><h1>Admin</h1>
+<div id="login"><p>Sign in with a GitHub fine-grained token for this repository. It is never saved.</p>
+<label>GitHub username<input id="owner"></label><label>Repository name<input id="repo"></label><label>Branch<input id="branch" value="main"></label>
+<label>Access token<input id="token" type="password" autocomplete="off"></label><button id="go" class="btn main">Sign in</button></div>
+<div id="panel" hidden><div class="tools"><button id="save" class="btn main">Publish changes</button><button id="out">Sign out</button></div>
+<div id="form"></div></div>
+<p id="status" role="status"></p></main><script src="admin.js?v=4"></script></body></html>
